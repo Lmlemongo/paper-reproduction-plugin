@@ -1,0 +1,7 @@
+{
+  "name": "paper-reproduction",
+  "description": "Automated academic paper reproduction agent - analyze papers, set up environments, implement methods, run experiments, and validate results",
+  "version": "1.0.0",
+  "author": "Claude Code User",
+  "license": "MIT"
+}
